@@ -11,7 +11,7 @@ class TaskTest extends TestCase
     use RefreshDatabase;
 
     public function test_user_bisa_melihat_tugas() {
-        $tasks = Task::factory(10)->create();
+        $tasks = Task::factory(20)->create();
 
         $response = $this->get('/task');
 
