@@ -27,7 +27,7 @@ class TaskTest extends TestCase
     }
 
     public function test_user_mengedit_tugas() {
-        $tasks = Task::factory(10)->create();
+        $tasks = Task::factory(20)->create();
 
         $task = $tasks[0];
 
@@ -39,7 +39,7 @@ class TaskTest extends TestCase
     }
 
     public function test_user_menghapus_tugas() {
-        $tasks = Task::factory(10)->create();
+        $tasks = Task::factory(20)->create();
 
         $task = $tasks[0];
 
@@ -49,7 +49,7 @@ class TaskTest extends TestCase
     }
 
     public function test_user_menandai_selesai() {
-        $tasks = Task::factory(10)->create();
+        $tasks = Task::factory(20)->create();
 
         $task = $tasks[0];
 
